@@ -8,7 +8,7 @@
   </p>
 </p>
 
-**bettercap** is a complete reimplementation of bettercap, the Swiss army knife for network attacks and monitoring. It is faster, stabler, smaller, easier to install and to use.
+**bettercap** is the Swiss army knife for network attacks and monitoring.
 
 ## How to Install
 
@@ -20,5 +20,6 @@ Make sure you have a correctly configured **Go >= 1.8** environment, that `$GOPA
 
 This command will download bettercap, install its dependencies, compile it and move the `bettercap` executable to `$GOPATH/bin`.
 
-Now you can use `sudo bettercap -h` to show the basic command line options and just `sudo bettercap` to start an interactive session on your default network interface.
+Now you can use `sudo bettercap -h` to show the basic command line options and just `sudo bettercap` to start an 
+[interactive session](https://github.com/bettercap/bettercap/wiki/Interactive-Mode) on your default network interface, otherwise you can [load a caplet](https://github.com/bettercap/bettercap/wiki/Caplets) from [the dedicated repository](https://github.com/bettercap/caplets).
 
