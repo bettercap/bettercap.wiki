@@ -9,3 +9,16 @@
 </p>
 
 **bettercap** is a complete reimplementation of bettercap, the Swiss army knife for network attacks and monitoring. It is faster, stabler, smaller, easier to install and to use.
+
+## How to Install
+
+A [precompiled version is available](https://github.com/bettercap/bettercap/releases) for each release, alternatively you can use the latest version of the source code from this repository in order to build your own binary.
+
+Make sure you have a correctly configured **Go >= 1.8** environment, that `$GOPATH/bin` is in `$PATH` and the `libpcap-dev` package installed for your system, then:
+
+    $ go get github.com/bettercap/bettercap
+
+This command will download bettercap, install its dependencies, compile it and move the `bettercap` executable to `$GOPATH/bin`.
+
+Now you can use `sudo bettercap -h` to show the basic command line options and just `sudo bettercap` to start an interactive session on your default network interface.
+
