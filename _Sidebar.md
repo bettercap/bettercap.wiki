@@ -18,10 +18,10 @@
   * [dns.spoof](https://github.com/bettercap/bettercap/wiki/dns.spoof)
 * **Proxies**
   * [tcp.proxy](https://github.com/bettercap/bettercap/wiki/tcp.proxy)
-  * [tcp.proxy modules](https://github.com/bettercap/bettercap/wiki/tcp.modules)
+    * [modules](https://github.com/bettercap/bettercap/wiki/tcp.modules)
   * [http.proxy](https://github.com/bettercap/bettercap/wiki/http.proxy)
   * [https.proxy](https://github.com/bettercap/bettercap/wiki/https.proxy)
-  * [http(s).proxy modules](https://github.com/bettercap/bettercap/wiki/http.modules)
+    * [modules](https://github.com/bettercap/bettercap/wiki/http.modules)
 * **Servers**
   * [http.server](https://github.com/bettercap/bettercap/wiki/http.server)
 * **Utils**
