@@ -13,7 +13,7 @@ A TCP transparent proxy that can be scripted using [javascript modules](https://
 | parameter | default | description |
 |-----------|---------|-------------|
 | `tcp.port` | `443` | TCP port to redirect when the proxy is activated. |
-| `tcp.address` | `` | Remote address of the TCP proxy. |
+| `tcp.address` |  | **Mandatory** remote address of the TCP proxy. |
 | `tcp.proxy.port` | `8443` | Port to bind the TCP proxy to. |
 | `tcp.proxy.address` | `<interface address>` | Address to bind the TCP proxy to. |
 | `tcp.proxy.script` | | Path of a [proxy module script](https://github.com/bettercap/bettercap/wiki/tcp.modules). |
