@@ -1,2 +1,1 @@
-website: [bettercap.org](https://www.bettercap.org/)  
-twitter: [@bettercap](https://twitter.com/bettercap)
+[bettercap.org](https://www.bettercap.org/) | [@bettercap](https://twitter.com/bettercap) | [team](https://github.com/orgs/bettercap/people)
