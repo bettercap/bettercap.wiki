@@ -21,6 +21,6 @@ Show every event:
 
     > events.show
 
-Show the last 5 events:
+Show the last 5 events, sleep one second and then clear the buffer:
 
-    > events.show 5
+    > events.show 5; sleep 1; events.clear
