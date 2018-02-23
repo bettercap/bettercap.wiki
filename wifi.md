@@ -20,7 +20,7 @@ The `wifi.*` modules work with a WiFi interface supporting monitor mode and pack
 
 **Examples**
 
-Use the ticker and wifi.recon modules to create a WiFi scanner (performing channel hopping on every supported frequency):
+Use the [ticker](https://github.com/bettercap/bettercap/wiki/ticker) and `wifi.recon` modules to create a WiFi scanner (performing channel hopping on every supported frequency):
 
     > set ticker.commands "clear; wifi.show"; wifi.recon on; ticker on
 
