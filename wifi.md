@@ -1,0 +1,26 @@
+The `wifi.*` modules work with a WiFi interface supporting monitor mode and packet injection and they are used to monitor and perform wireless attacks on 802.11.
+
+**Commands**
+
+| command | description |
+|---------|-------------|
+| `wifi.recon on` | Start 802.11 wireless base stations discovery. |
+| `wifi.recon off` | Stop 802.11 wireless base stations discovery. |
+| `wifi.recon BSSID` | Set 802.11 base station address to filter for. |
+| `wifi.recon clear` | Remove the 802.11 base station filter. |
+| `wifi.deauth BSSID` | Start a 802.11 deauth attack, if an access point BSSID is provided, every client will be deauthenticated, otherwise only the selected client. |
+| `wifi.show` | Show current wireless stations list (default sorting by RSSI). |
+
+
+**Parameters**
+
+| parameter | default | description |
+|-----------|---------|-------------|
+| `wifi.recon.channel` |  | WiFi channel or empty for channel hopping. | 
+
+**Examples**
+
+Use the ticker and wifi.recon modules to create a WiFi scanner (performing channel hopping on every supported frequency):
+
+    > set ticker.commands "clear; wifi.show"; wifi.recon on; ticker on
+
