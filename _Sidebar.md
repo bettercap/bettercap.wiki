@@ -11,7 +11,7 @@
   * [net.recon](https://github.com/bettercap/bettercap/wiki/net.recon)
   * [net.probe](https://github.com/bettercap/bettercap/wiki/net.probe)
   * [wifi.recon / wifi.deauth](https://github.com/bettercap/bettercap/wiki/wifi)
-  * [api.rest](https://github.com/bettercap/bettercap/wiki/api.rest)
+  * api.rest
 * **Spoofers**
   * arp.spoof
   * dhcp6.spoof
