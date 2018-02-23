@@ -19,3 +19,7 @@ This module can be used to execute a given set of commands periodically in the i
 Start probing for hosts, clear the screen and plot discovered endpoints every second (will use default parameters):
 
     > net.probe on; clear; ticker on
+
+Keep deauthing clients from the access point with BSSID `DE:AD:BE:EF:DE:AD` every five seconds:
+
+    > set ticker.period 5; set ticker.commands "wifi.deauth DE:AD:BE:EF:DE:AD"; ticker on
