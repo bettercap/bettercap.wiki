@@ -17,8 +17,9 @@
   * [dhcp6.spoof](https://github.com/bettercap/bettercap/wiki/dhcp6.spoof)
   * [dns.spoof](https://github.com/bettercap/bettercap/wiki/dns.spoof)
 * **Proxies**
-  * http.proxy
-  * https.proxy
+  * [http.proxy](https://github.com/bettercap/bettercap/wiki/http.proxy)
+  * [https.proxy](https://github.com/bettercap/bettercap/wiki/https.proxy)
+  * [http(s).proxy modules](https://github.com/bettercap/bettercap/wiki/http.modules)
 * **Servers**
   * http.server
 * **Utils**
