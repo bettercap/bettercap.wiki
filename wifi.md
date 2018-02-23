@@ -24,3 +24,6 @@ Use the ticker and wifi.recon modules to create a WiFi scanner (performing chann
 
     > set ticker.commands "clear; wifi.show"; wifi.recon on; ticker on
 
+Keep deauthing clients from the access point with BSSID `DE:AD:BE:EF:DE:AD` every five seconds:
+
+    > set ticker.period 5; set ticker.commands "wifi.deauth DE:AD:BE:EF:DE:AD"; ticker on
