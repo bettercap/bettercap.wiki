@@ -16,3 +16,15 @@ If no `-caplet` option is specified, bettercap will start in interactive mode, a
 To get a grasp of what you can do, type `help` and the general help menu will be shown, you can also have module specific help by using `help module-name` (for instance try with `help net.recon`), to see which modules are running and their configuration at any time, you can use the `active` command.
 
 To print all variables and their values instead, you can use `get *` or `get variable-name` to get a single variable (try with `get gateway.address`), to set a new value you can simply `set variable-name new-value` (a value of `""` will clear the variable contents).
+
+### Commands 
+
+| command | description |
+| ------------- | ------------- |
+| `help` / `help MODULE` | List available commands or show module specific help if no module name is provided. |
+| `active` | Show information about active modules. |
+| `quit` / `q` | Close the session and exit. |
+| `sleep SECONDS` | Sleep for the given amount of seconds. |
+| `get VARIABLE` | Get the value of `VARIABLE`, use `*` for all. |
+| `set VARIABLE VALUE` | Set the value of `VARIABLE` to `VALUE`. |
+| `clear` | Clear the screen . |
