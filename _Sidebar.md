@@ -21,10 +21,10 @@
   * [https.proxy](https://github.com/bettercap/bettercap/wiki/https.proxy)
   * [http(s).proxy modules](https://github.com/bettercap/bettercap/wiki/http.modules)
 * **Servers**
-  * http.server
+  * [http.server](https://github.com/bettercap/bettercap/wiki/http.server)
 * **Utils**
-  * mac.changer
-  * net.sniff
-  * syn.scan
-  * wake on lan
+  * [mac.changer](https://github.com/bettercap/bettercap/wiki/mac.changer)
+  * [net.sniff](https://github.com/bettercap/bettercap/wiki/net.sniff)
+  * [syn.scan](https://github.com/bettercap/bettercap/wiki/syn.scan)
+  * [wake on lan](https://github.com/bettercap/bettercap/wiki/wol)
 * [Caplets](https://github.com/bettercap/bettercap/wiki/Caplets)
