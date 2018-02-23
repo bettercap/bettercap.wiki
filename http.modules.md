@@ -1,6 +1,11 @@
 The `http.proxy` and `https.proxy` modules can be scripted using javascript files that must declare at least one of the following functions:
 
 ```js
+// called when the script is loaded
+function onLoad() {
+
+}
+
 // called when the request is received by the proxy
 // and before it is sent to the real server.
 function onRequest(req, res) {
