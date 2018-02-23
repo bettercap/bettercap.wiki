@@ -15,3 +15,5 @@ Cross compile bettercap itself:
 
     cd $GOPATH/src/github.com/bettercap/bettercap
     env CC=arm-linux-gnueabi-gcc CGO_ENABLED=1 GOOS=linux GOARCH=arm CGO_LDFLAGS="-L/tmp/libpcap-$PCAPV" make
+
+For other cross compilation examples it is possible to look at the [build.sh](https://github.com/bettercap/bettercap/blob/master/build.sh) script.
