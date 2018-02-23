@@ -7,7 +7,7 @@
 * [Changing the Prompt](https://github.com/bettercap/bettercap/wiki/Changing-the-Prompt)
 * **Core Modules**
   * [events.stream](https://github.com/bettercap/bettercap/wiki/events.stream)
-  * ticker
+  * [ticker](https://github.com/bettercap/bettercap/wiki/ticker)
   * api.rest
   * net.recon
   * net.probe
