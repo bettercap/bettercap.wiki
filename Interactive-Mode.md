@@ -17,7 +17,7 @@ To get a grasp of what you can do, type `help` and the general help menu will be
 
 To print all variables and their values instead, you can use `get *` or `get variable-name` to get a single variable (try with `get gateway.address`), to set a new value you can simply `set variable-name new-value` (a value of `""` will clear the variable contents).
 
-### Commands 
+### Basic Commands 
 
 | command | description |
 | ------------- | ------------- |
