@@ -1,0 +1,56 @@
+The `http.proxy` and `https.proxy` modules can be scripted using javascript files that must declare at least one of the following functions:
+
+```js
+// called when the request is received by the proxy
+// and before it is sent to the real server.
+function onRequest(req, res) {
+
+}
+
+// called when the request is sent to the real server
+// and a response is received
+function onResponse(req, res) {
+
+}
+```
+
+Modules can change the `req` request and `res` response objects, for instance the [web-override.cap caplet](https://github.com/bettercap/caplets/blob/master/web-override.cap) is using the `onRequest` function in order to override every request before it is executed with a fake response:
+
+```js
+function onRequest(req, res) {
+    res.Status      = 200;
+    res.ContentType = "text/html";
+    res.Headers     = "Connection: close";
+    res.Body        =  readFile("caplets/www/index.html");
+}
+```
+
+The [login-man-abuse.cap caplet](https://github.com/bettercap/caplets/blob/master/login-man-abuse.cap) instead will use the `onResponse` handler to inject its malicious javascript file in every html response:
+
+```js
+function onResponse(req, res) {
+    if( res.ContentType.indexOf('text/html') == 0 ){
+        var body = res.ReadBody();
+        if( body.indexOf('</head>') != -1 ) {
+            res.Body = body.replace( 
+                '</head>', 
+                '<script type="text/javascript">' + "\n" +
+                    AbuserJavascript +
+                '</script>' +
+                '</head>'
+            ); 
+        }
+    }
+}
+```
+
+### Builtin Functions
+
+Modules can use the following builtin functions.
+
+| function | description |
+|----------|-------------|
+| `readFile("/path/to/file")` | Return the contents of a file as a string. |
+| `log("message")` | Log a message in the interactive session (its level will be `INFO`). |
+| `env("iface.ipv4")` | Read a variable. |
+| `env("foo", "bar")` | Set a variable. |
