@@ -28,3 +28,6 @@ To print all variables and their values instead, you can use `get *` or `get var
 | `get VARIABLE` | Get the value of `VARIABLE`, use `*` for all. |
 | `set VARIABLE VALUE` | Set the value of `VARIABLE` to `VALUE`. |
 | `clear` | Clear the screen . |
+| `include CAPLET` | Load and run this caplet in the current session. |
+| `!COMMAND` | Execute a shell command and print its output. |
+| `alias MAC NAME` | Assign an alias to a given endpoint given its MAC address (will be persistent on file and used for the `net.show` command. |
