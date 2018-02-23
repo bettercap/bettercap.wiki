@@ -1,4 +1,4 @@
-A module to perform SYN port scanning.
+A module to perform SYN port scanning, as open ports are discovered the `tcp-ports` meta field of the endpoints will be filled ( it will be shown in the `new.show` view ).
 
 **Commands**
 
