@@ -15,7 +15,74 @@ If no `-caplet` option is specified, bettercap will start in interactive mode, a
 
 To get a grasp of what you can do, type `help` and the general help menu will be shown, you can also have module specific help by using `help module-name` (for instance try with `help net.recon`), to see which modules are running and their configuration at any time, you can use the `active` command.
 
-To print all variables and their values instead, you can use `get *` or `get variable-name` to get a single variable (try with `get gateway.address`), to set a new value you can simply `set variable-name new-value` (a value of `""` will clear the variable contents).
+To print all variables and their values instead, you can use `get *` or `get variable-name` to get a single variable (try with `get gateway.address`), to set a new value you can simply `set variable-name new-value` (a value of `""` will clear the variable contents), on a typical session variables look like this.
+
+    192.168.1.0/24 > 192.168.1.17  » get *
+
+
+                            $: '{by}{fw}{cidr} {fb}> {env.iface.ipv4} {reset} {bold}» {reset}'
+
+             api.rest.address: '<interface address>'
+         api.rest.certificate: '~/.bcap-api.rest.certificate.pem'
+                 api.rest.key: '~/.bcap-api.rest.key.pem'
+            api.rest.password: ''
+                api.rest.port: '8083'
+            api.rest.username: ''
+
+            arp.spoof.targets: '<entire subnet>'
+
+          dhcp6.spoof.address: '<interface address>'
+          dhcp6.spoof.domains: 'microsoft.com, goole.com, facebook.com, apple.com, twitter.com'
+
+            dns.spoof.address: '<interface address>'
+                dns.spoof.all: 'false'
+            dns.spoof.domains: '*'
+
+         events.stream.filter: ''
+
+              gateway.address: '192.168.1.1'
+                  gateway.mac: 'de:ad:be:ef:de:ad'
+
+                    http.port: '80'
+           http.proxy.address: '<interface address>'
+              http.proxy.port: '8080'
+            http.proxy.script: ''
+          http.server.address: '<interface address>'
+             http.server.path: '.'
+             http.server.port: '80'
+
+                   https.port: '443'
+          https.proxy.address: '<interface address>'
+      https.proxy.certificate: '~/.bettercap-ca.cert.pem'
+              https.proxy.key: '~/.bettercap-ca.key.pem'
+             https.proxy.port: '8083'
+           https.proxy.script: ''
+
+                  iface.index: '6'
+                   iface.ipv4: '192.168.1.17'
+                   iface.ipv6: 'fe80::dddd:dddd:ffff:ffff'
+                    iface.mac: 'de:ad:be:ef:de:ad'
+                   iface.name: 'enx18ffffffff'
+
+                    log.debug: 'false'
+                   log.silent: 'false'
+
+          mac.changer.address: '<random mac>'
+            mac.changer.iface: '<interface name>'
+
+           net.probe.throttle: '10'
+             net.sniff.filter: 'not arp'
+              net.sniff.local: 'false'
+             net.sniff.output: ''
+             net.sniff.regexp: ''
+             net.sniff.source: ''
+            net.sniff.verbose: 'true'
+
+              ticker.commands: 'clear; net.show'
+                ticker.period: '1'
+
+           wifi.recon.channel: ''
+
 
 ### Basic Commands 
 
