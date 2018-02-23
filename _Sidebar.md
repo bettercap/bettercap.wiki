@@ -25,5 +25,5 @@
   * mac.changer
   * net.sniff
   * syn.scan
-  * wol (wake on lan)
+  * wake on lan
 * [Caplets](https://github.com/bettercap/bettercap/wiki/Caplets)
