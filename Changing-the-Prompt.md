@@ -33,4 +33,4 @@ There are also other operators you can use in order to access specific informati
 | `{net.received.human}` | Number of bytes being sniffed from the tool from the network (human readable form). |
 | `{net.packets}` | Number of packets being sniffed by the tool from the network. |
 
-And finally, you can access and use any variable that has been declared in the interactive session using the `{env.NAME-OF-THE-VAR}` operator, for instance, the default prompt is using `{env.iface.ipv4}' that is replaced by the `iface.ipv4` session variable contents ( you can check it using the `get iface.ipv4` command ).
+And finally, you can access and use any variable that has been declared in the interactive session using the `{env.NAME-OF-THE-VAR}` operator, for instance, the default prompt is using `{env.iface.ipv4}` that is replaced by the `iface.ipv4` session variable contents ( you can check it using the `get iface.ipv4` command ).
