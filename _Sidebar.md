@@ -13,9 +13,9 @@
   * [wifi.recon / wifi.deauth](https://github.com/bettercap/bettercap/wiki/wifi)
   * api.rest
 * **Spoofers**
-  * arp.spoof
-  * dhcp6.spoof
-  * dns.spoof
+  * [arp.spoof](https://github.com/bettercap/bettercap/wiki/arp.spoof)
+  * [dhcp6.spoof](https://github.com/bettercap/bettercap/wiki/dhcp6.spoof)
+  * [dns.spoof](https://github.com/bettercap/bettercap/wiki/dns.spoof)
 * **Proxies**
   * http.proxy
   * https.proxy
