@@ -6,7 +6,7 @@
 * [Interactive Mode](https://github.com/bettercap/bettercap/wiki/Interactive-Mode)
 * [Changing the Prompt](https://github.com/bettercap/bettercap/wiki/Changing-the-Prompt)
 * **Core Modules**
-  * events.stream
+  * [events.stream](https://github.com/bettercap/bettercap/wiki/events.stream)
   * ticker
   * api.rest
   * net.recon
