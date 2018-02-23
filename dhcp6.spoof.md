@@ -37,4 +37,5 @@ dns.spoof on
 set $ {by}{fw}{cidr} {fb}> {env.iface.ipv6} {reset} {bold}» {reset}
 # clear the events buffer and the screen
 events.clear
-clear```
+clear
+```
