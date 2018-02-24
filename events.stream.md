@@ -22,6 +22,10 @@ Show the last 5 events, sleep one second and then clear the buffer:
 
     > events.show 5; sleep 1; events.clear
 
+Ignore events from WiFi clients while using one of the [wifi modules](https://github.com/bettercap/bettercap/wiki/wifi):
+
+    > events.ignore wifi.client. 
+
 Start bettercap while muting events of the `net.recon` module ( new endpoint found, endpoint lost, etc ), sleep for one second and then enable them back (used to suppress initial discovery messages):
 
     $ sudo bettercap -eval "events.ignore endpoint.; sleep 1; events.include endpoint."
