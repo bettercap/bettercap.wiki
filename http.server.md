@@ -14,6 +14,8 @@ A simple HTTP server, used to serve files and scripts across the network.
 | `http.server.path` | `.` | Server folder. | 
 | `http.server.address` |  `<interface address>` | Address to bind the http server to. |
 | `http.server.port` | `80` | Port to bind the http server to. |
+| `http.server.certificate` |  | TLS certificate file, if not empty will configure this as a HTTPS server (will be auto generated if filled but not existing). |
+| `http.server.key` |  | TLS key file, if not empty will configure this as a HTTPS server (will be auto generated if filled but not existing). |
 
 **Examples**
 
