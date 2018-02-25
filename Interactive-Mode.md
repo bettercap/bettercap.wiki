@@ -6,6 +6,7 @@ The basic command line arguments ( `bettercap -h` ) are:
 | `-eval COMMANDS` | Run one or more commands separated by `;` in the interactive session, used to set variables via command line. |
 | `-iface INTERFACE` | Network interface to bind to, if empty the default interface will be auto selected (accepts interface name, ip or mac address). |
 | `-no-history` | Disable the interactive session history file `~/.bettercap.history`. |
+| `-env-file FILENAME` | Load environment variables from this file if found, set to empty to disable environment persistance. (default `~/bettercap.env`) |
 | `-cpu-profile FILENAME` | Write cpu profile file (used for debugging and benchmarking). |
 | `-mem-profile FILENAME` | Write memory profile to file (used for debugging and benchmarking). |
 | `-silent` | Suppress all logs which are not errors. |
