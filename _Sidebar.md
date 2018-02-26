@@ -8,10 +8,12 @@
 * **Core Modules**
   * [events.stream](https://github.com/bettercap/bettercap/wiki/events.stream)
   * [ticker](https://github.com/bettercap/bettercap/wiki/ticker)
+  * [api.rest](https://github.com/bettercap/bettercap/wiki/api.rest)
+* **Recon**
   * [net.recon](https://github.com/bettercap/bettercap/wiki/net.recon)
   * [net.probe](https://github.com/bettercap/bettercap/wiki/net.probe)
   * [wifi.recon / wifi.deauth](https://github.com/bettercap/bettercap/wiki/wifi)
-  * [api.rest](https://github.com/bettercap/bettercap/wiki/api.rest)
+  * [ble.recon](https://github.com/bettercap/bettercap/wiki/ble)
 * **Spoofers**
   * [arp.spoof](https://github.com/bettercap/bettercap/wiki/arp.spoof)
   * [dhcp6.spoof](https://github.com/bettercap/bettercap/wiki/dhcp6.spoof)
