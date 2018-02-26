@@ -10,10 +10,10 @@
   * [ticker](https://github.com/bettercap/bettercap/wiki/ticker)
   * [api.rest](https://github.com/bettercap/bettercap/wiki/api.rest)
 * **Recon**
+  * [ble.recon](https://github.com/bettercap/bettercap/wiki/ble)
+  * [wifi.recon / wifi.deauth](https://github.com/bettercap/bettercap/wiki/wifi)
   * [net.recon](https://github.com/bettercap/bettercap/wiki/net.recon)
   * [net.probe](https://github.com/bettercap/bettercap/wiki/net.probe)
-  * [wifi.recon / wifi.deauth](https://github.com/bettercap/bettercap/wiki/wifi)
-  * [ble.recon](https://github.com/bettercap/bettercap/wiki/ble)
 * **Spoofers**
   * [arp.spoof](https://github.com/bettercap/bettercap/wiki/arp.spoof)
   * [dhcp6.spoof](https://github.com/bettercap/bettercap/wiki/dhcp6.spoof)
