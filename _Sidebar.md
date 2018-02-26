@@ -5,7 +5,10 @@
   * [cross compilation (ARM example)](https://github.com/bettercap/bettercap/wiki/Cross-Compilation-(-ARM-example-))
 * [Interactive Mode](https://github.com/bettercap/bettercap/wiki/Interactive-Mode)
 * [Changing the Prompt](https://github.com/bettercap/bettercap/wiki/Changing-the-Prompt)
-* **Core Modules**
+
+## Modules
+
+* **Core**
   * [events.stream](https://github.com/bettercap/bettercap/wiki/events.stream)
   * [ticker](https://github.com/bettercap/bettercap/wiki/ticker)
   * [api.rest](https://github.com/bettercap/bettercap/wiki/api.rest)
