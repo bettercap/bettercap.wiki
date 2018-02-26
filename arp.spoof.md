@@ -13,7 +13,7 @@ This module keeps spoofing selected hosts on the network using crafted ARP packe
 
 | parameter | default | description |
 |-----------|---------|-------------|
-| `arp.spoof.targets` | `<entire subnet>` | IP addresses to spoof ([a list of supported range formats](https://github.com/malfunkt/iprange)). | 
+| `arp.spoof.targets` | `<entire subnet>` | IP addresses to spoof ([a list of supported range formats](https://github.com/malfunkt/iprange)), this parameter also allows MAC addresses along with IP ranges. | 
 
 **Examples**
 
