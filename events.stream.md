@@ -7,6 +7,7 @@ This module is enabled by default and is responsible for reporting events (logs,
 | `events.stream on` | Start the events stream. |
 | `events.stream off` | Stop the events stream. |
 | `events.show LIMIT?` | Show the events stream ( `LIMIT` is an optional parameter ). |
+| `events.waitfor TAG TIMEOUT?` | Wait for an event with the given tag either forever or for a timeout in seconds. |
 | `events.ignore FILTER` | Events with an identifier matching this filter will not be shown (use multiple times to add more filters). | 
 | `events.include FILTER` | Used to remove filters passed with the events.ignore command. |
 | `events.clear` | Clear the events stream buffer. |
@@ -21,6 +22,14 @@ Show every event:
 Show the last 5 events, sleep one second and then clear the buffer:
 
     > events.show 5; sleep 1; events.clear
+
+Start discovering BLE devices and wait that at least one is detected:
+
+    > ble.recon on; events.waitfor ble.device.new
+
+The same but with a timeout of 10 seconds:
+
+    > ble.recon on; events.waitfor ble.device.new 10
 
 Ignore events from WiFi clients while using one of the [wifi modules](https://github.com/bettercap/bettercap/wiki/wifi):
 
