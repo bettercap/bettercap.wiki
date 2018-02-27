@@ -13,8 +13,8 @@
   * [ticker](https://github.com/bettercap/bettercap/wiki/ticker)
   * [api.rest](https://github.com/bettercap/bettercap/wiki/api.rest)
 * **Recon**
-  * [ble.recon / ble.enum / ble.write](https://github.com/bettercap/bettercap/wiki/ble)
-  * [wifi.recon / wifi.deauth](https://github.com/bettercap/bettercap/wiki/wifi)
+  * [ble.recon / enum / write](https://github.com/bettercap/bettercap/wiki/ble)
+  * [wifi.recon / deauth](https://github.com/bettercap/bettercap/wiki/wifi)
   * [net.recon](https://github.com/bettercap/bettercap/wiki/net.recon)
   * [net.probe](https://github.com/bettercap/bettercap/wiki/net.probe)
 * **Spoofers**
