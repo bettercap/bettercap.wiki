@@ -3,6 +3,7 @@
   * [on Linux and macOS](https://github.com/bettercap/bettercap/wiki/Compilation-on-Linux-and-macOS)
   * [on Windows](https://github.com/bettercap/bettercap/wiki/Compilation-on-Windows)
   * [cross compilation (ARM example)](https://github.com/bettercap/bettercap/wiki/Cross-Compilation-(-ARM-example-))
+  * [Known Issues](https://github.com/bettercap/bettercap/wiki/Known-Compilation-Issues)
 * [Interactive Mode](https://github.com/bettercap/bettercap/wiki/Interactive-Mode)
 * [Changing the Prompt](https://github.com/bettercap/bettercap/wiki/Changing-the-Prompt)
 
