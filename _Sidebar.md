@@ -35,4 +35,5 @@
   * [net.sniff](https://github.com/bettercap/bettercap/wiki/net.sniff)
   * [syn.scan](https://github.com/bettercap/bettercap/wiki/syn.scan)
   * [wake on lan](https://github.com/bettercap/bettercap/wiki/wol)
+  * [gps](https://github.com/bettercap/bettercap/wiki/gps)
 * [Caplets](https://github.com/bettercap/bettercap/wiki/Caplets)
