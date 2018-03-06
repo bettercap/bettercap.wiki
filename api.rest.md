@@ -17,6 +17,7 @@ A RESTful API to script and/or interact with the session.
 | `api.rest.port` | `8083` | Port to bind the API REST server to. | 
 | `api.rest.username` | | **Mandatory** API HTTP basic auth username. | 
 | `api.rest.password` | | **Mandatory** API HTTP basic auth password. | 
+| `api.rest.websocket` | `false` | If true the `/api/events` route will be available as a websocket endpoint instead of HTTPS. |
 
 ## Routes
 
