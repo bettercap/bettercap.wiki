@@ -1,4 +1,4 @@
-Replies to DHCPv6 messages, providing victims with a link-local IPv6 address and setting the attacker host as default DNS server ([https://github.com/fox-it/mitm6/](https://github.com/fox-it/mitm6/)), must be used together with the [dns.spoof](https://github.com/bettercap/bettercap/wiki/dns.spoof) module.
+Replies to DHCPv6 messages, providing victims with a link-local IPv6 address and setting the attacker host as default DNS server (as described [here](https://github.com/fox-it/mitm6/)), must be used together with the [dns.spoof](https://github.com/bettercap/bettercap/wiki/dns.spoof) module.
 
 **Commands**
 
