@@ -15,4 +15,5 @@ A full featured HTTP transparent proxy that can be scripted using [javascript mo
 | `http.port` | `80` | HTTP port to redirect when the proxy is activated. |
 | `http.proxy.address` | `<interface address>` | Address to bind the HTTP proxy to. |
 | `http.proxy.port` | `8080` | Port to bind the HTTP proxy to. |
+| `http.proxy.sslstrip` | `true` | Enable or disable SSL stripping. |
 | `http.proxy.script` | | Path of a [proxy module script](https://github.com/bettercap/bettercap/wiki/http.modules). |
