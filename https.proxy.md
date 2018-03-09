@@ -17,5 +17,5 @@ A full featured HTTPS transparent proxy that can be scripted using [javascript m
 | `https.proxy.port` | `8083` | Port to bind the HTTPS proxy to. |
 | `https.proxy.certificate` | `~/.bettercap-ca.cert.pem` | HTTPS proxy certification authority TLS certificate file. |
 | `https.proxy.key` | `~/.bettercap-ca.key.pem` | HTTPS proxy certification authority TLS key file. |
-| `https.proxy.sslstrip` | `true` | Enable or disable SSL stripping. |
+| `https.proxy.sslstrip` | `false` | Enable or disable SSL stripping. |
 | `https.proxy.script` | | Path of a [proxy module script](https://github.com/bettercap/bettercap/wiki/http.modules). |
