@@ -6,6 +6,7 @@
   * **[Known Issues](https://github.com/bettercap/bettercap/wiki/Known-Compilation-Issues)**
 * [Interactive Mode](https://github.com/bettercap/bettercap/wiki/Interactive-Mode)
 * [Changing the Prompt](https://github.com/bettercap/bettercap/wiki/Changing-the-Prompt)
+* [Caplets](https://github.com/bettercap/bettercap/wiki/Caplets)
 
 ## Modules
 
@@ -13,27 +14,28 @@
   * [events.stream](https://github.com/bettercap/bettercap/wiki/events.stream)
   * [ticker](https://github.com/bettercap/bettercap/wiki/ticker)
   * [api.rest](https://github.com/bettercap/bettercap/wiki/api.rest)
-* **Recon**
+* **Bluetooth Low Energy**
   * [ble.recon / enum / write](https://github.com/bettercap/bettercap/wiki/ble)
+* **802.11**
   * [wifi.recon / deauth](https://github.com/bettercap/bettercap/wiki/wifi)
+* **Ethernet and IP**
   * [net.recon](https://github.com/bettercap/bettercap/wiki/net.recon)
   * [net.probe](https://github.com/bettercap/bettercap/wiki/net.probe)
-* **Spoofers**
-  * [arp.spoof](https://github.com/bettercap/bettercap/wiki/arp.spoof)
-  * [dhcp6.spoof](https://github.com/bettercap/bettercap/wiki/dhcp6.spoof)
-  * [dns.spoof](https://github.com/bettercap/bettercap/wiki/dns.spoof)
-* **Proxies**
-  * [tcp.proxy](https://github.com/bettercap/bettercap/wiki/tcp.proxy)
-    * [modules](https://github.com/bettercap/bettercap/wiki/tcp.modules)
-  * [http.proxy](https://github.com/bettercap/bettercap/wiki/http.proxy)
-  * [https.proxy](https://github.com/bettercap/bettercap/wiki/https.proxy)
-    * [modules](https://github.com/bettercap/bettercap/wiki/http.modules)
+  * [net.sniff](https://github.com/bettercap/bettercap/wiki/net.sniff)
+  * [syn.scan](https://github.com/bettercap/bettercap/wiki/syn.scan)
+  * [wake on lan](https://github.com/bettercap/bettercap/wiki/wol)
+  * **Spoofers**
+    * [arp.spoof](https://github.com/bettercap/bettercap/wiki/arp.spoof)
+    * [dhcp6.spoof](https://github.com/bettercap/bettercap/wiki/dhcp6.spoof)
+    * [dns.spoof](https://github.com/bettercap/bettercap/wiki/dns.spoof)
+   * **Proxies**
+     * [tcp.proxy](https://github.com/bettercap/bettercap/wiki/tcp.proxy)
+       * [modules](https://github.com/bettercap/bettercap/wiki/tcp.modules)
+     * [http.proxy](https://github.com/bettercap/bettercap/wiki/http.proxy)
+     * [https.proxy](https://github.com/bettercap/bettercap/wiki/https.proxy)
+       * [modules](https://github.com/bettercap/bettercap/wiki/http.modules)
 * **Servers**
   * [http.server](https://github.com/bettercap/bettercap/wiki/http.server)
 * **Utils**
   * [mac.changer](https://github.com/bettercap/bettercap/wiki/mac.changer)
-  * [net.sniff](https://github.com/bettercap/bettercap/wiki/net.sniff)
-  * [syn.scan](https://github.com/bettercap/bettercap/wiki/syn.scan)
-  * [wake on lan](https://github.com/bettercap/bettercap/wiki/wol)
   * [gps](https://github.com/bettercap/bettercap/wiki/gps)
-* [Caplets](https://github.com/bettercap/bettercap/wiki/Caplets)
