@@ -12,6 +12,11 @@ This module is enabled by default and is responsible for reporting events (logs,
 | `events.include FILTER` | Used to remove filters passed with the events.ignore command. |
 | `events.clear` | Clear the events stream buffer. |
 
+**Parameters**
+
+| parameter | default | description |
+|-----------|---------|-------------|
+| `events.stream.output` |  | If not empty, events will be written to this file instead of the standard output. |
 
 **Examples**
 
