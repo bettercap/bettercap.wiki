@@ -20,6 +20,10 @@ This module is enabled by default and is responsible for reporting events (logs,
 
 **Examples**
 
+Start bettercap without colors and terminal effects and write events to the file `~/bettercap-events.log`:
+
+    # bettercap -no-colors -eval "set events.stream.output ~/bettercap-events.log"
+
 Show every event:
 
     > events.show
