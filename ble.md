@@ -19,3 +19,9 @@ Connect, enumerate and read characteristics from the BLE device `04:52:de:ad:be:
 Write the bytes `ff ff ff ff ff ff ff ff` to the BLE device `04:52:de:ad:be:ef` on its characteristics with UUID `234bfbd5e3b34536a3fe723620d4b78d`:
 
     > ble.write 04:52:de:ad:be:ef 234bfbd5e3b34536a3fe723620d4b78d ffffffffffffffff
+
+**Known Issues**
+
+* [ble.enum only works one time per execution](https://github.com/bettercap/bettercap/issues/163)
+* [incomplete support for macOS](https://github.com/bettercap/bettercap/issues/74)
+* Just not supported on Windows.
