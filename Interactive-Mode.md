@@ -101,3 +101,7 @@ To print all variables and their values instead, you can use `get *` or `get var
 | `include CAPLET` | Load and run this caplet in the current session. |
 | `!COMMAND` | Execute a shell command and print its output. |
 | `alias MAC NAME` | Assign an alias to a given endpoint given its MAC address (will be persistent on file and used for the `net.show` command. |
+
+**Known Issues**
+
+* [readline and colors not working correctly on Windows if using cmd.exe](https://github.com/bettercap/bettercap/issues/60)
