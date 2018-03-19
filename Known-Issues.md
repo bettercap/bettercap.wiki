@@ -1,10 +1,14 @@
-### error while loading shared libraries: libpcap.so.1
+### Error while loading shared libraries: libpcap.so.1
 
-If you already have libpcap installed, for istance:
+This error is due to bettercap being compiled on a GNU/Linux distribution with a different naming convention for the `libpcap` dynamic library, if you already have libpcap installed in your system, for instance:
 
     /usr/lib/i386-linux-gnu/libpcap.so.0.8
     /usr/lib/i386-linux-gnu/libpcap.so.1.8.1
     /usr/lib/x86_64-linux-gnu/libpcap.so.0.8
     /usr/lib/x86_64-linux-gnu/libpcap.so.1.8.1
 
-this error is due to bettercap being compiled on a GNU/Linux distribution with a different naming convention of this library, in this case all you have to do is creating a symlink to the version bettercap expects (or directly compile from source on your target system in order to link against the correct library).
+all you have to do is creating a symlink to the version bettercap expects (or directly compile from source on your target system in order to link against the correct library):
+
+    $ sudo ln -s /usr/lib/x86_64-linux-gnu/libpcap.so.1.8.1 /usr/lib/libpcap.so.1
+
+
