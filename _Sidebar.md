@@ -3,6 +3,7 @@
 * **Compilation**
   * [on Linux and macOS](https://github.com/bettercap/bettercap/wiki/Compilation-on-Linux-and-macOS)
   * [on Windows](https://github.com/bettercap/bettercap/wiki/Compilation-on-Windows)
+  * [on Android](https://github.com/bettercap/bettercap/wiki/Compilation-on-Android)
   * [cross compilation (ARM example)](https://github.com/bettercap/bettercap/wiki/Cross-Compilation-(-ARM-example-))
 * [Interactive Mode and Command Line Arguments](https://github.com/bettercap/bettercap/wiki/Interactive-Mode)
 * [Changing the Prompt](https://github.com/bettercap/bettercap/wiki/Changing-the-Prompt)
