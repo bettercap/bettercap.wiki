@@ -69,6 +69,7 @@ Modules can use the following builtin functions.
 | function | description |
 |----------|-------------|
 | `readFile("/path/to/file")` | Return the contents of a file as a string. |
+| `writeFile("/path/to/file", "hello world")` | Write the string `hello world` to a file, returns `null` or an error message. |
 | `log_debug("message")` | Log a message in the interactive session (its level will be `DEBUG`). |
 | `log_info("message")` | Log a message in the interactive session (its level will be `INFO`). |
 | `log_warn("message")` | Log a message in the interactive session (its level will be `WARNING`). |
