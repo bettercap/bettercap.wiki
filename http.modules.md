@@ -17,6 +17,15 @@ function onRequest(req, res) {
 function onResponse(req, res) {
 
 }
+
+// called every time an unknown session command is typed,
+// proxy modules can optionally handle custom commands this way:
+function onCommand(cmd) {
+    if( cmd == "test" ) {
+        log( "GOT COMMAND!")
+        return true
+    }
+}
 ```
 
 Modules can change the `req` request and `res` response objects, for instance the [web-override.cap caplet](https://github.com/bettercap/caplets/blob/master/web-override.cap) is using the `onRequest` function in order to override every request before it is executed with a fake response:
