@@ -22,7 +22,11 @@ function onResponse(req, res) {
 // proxy modules can optionally handle custom commands this way:
 function onCommand(cmd) {
     if( cmd == "test" ) {
-        log( "GOT COMMAND!")
+        /*
+         * Custom session command logic here.
+         */
+
+        // tell the session we handled this command
         return true
     }
 }
