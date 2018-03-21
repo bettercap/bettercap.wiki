@@ -38,8 +38,11 @@ Modules can change the `req` request and `res` response objects, for instance th
 function onRequest(req, res) {
     res.Status      = 200;
     res.ContentType = "text/html";
-    res.Headers     = "Connection: close";
     res.Body        =  readFile("caplets/www/index.html");
+    for (var i = 0; i < res.Headers.length; i++) {
+        res.RemoveHeader(res.Headers[i].Name);
+    }
+    res.SetHeader("Connection", "close");
 }
 ```
 
