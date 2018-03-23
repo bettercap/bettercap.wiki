@@ -11,4 +11,6 @@ all you have to do is creating a symlink to the version bettercap expects (or [d
 
     $ sudo ln -s /usr/lib/x86_64-linux-gnu/libpcap.so.1.8.1 /usr/lib/libpcap.so.1
 
+### Open Bugs
 
+[Here](https://github.com/bettercap/bettercap/issues?q=is%3Aissue+is%3Aopen+label%3Abug) you will find a list of currently known and still unfixed bugs.
