@@ -30,7 +30,7 @@ The loading order is:
 2. `./caplets/reload.cap`
 3. Any folder in the environment variable `$CAPSPATH` if defined (values are separated by `:` like in `$PATH`).
 
-## By filename
+## From the command line
 
 Using the `-caplet` command line argument, for example:
 
