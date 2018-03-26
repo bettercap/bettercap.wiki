@@ -14,7 +14,7 @@ This module keeps spoofing selected hosts on the network using crafted ARP packe
 | parameter | default | description |
 |-----------|---------|-------------|
 | `arp.spoof.targets` | `<entire subnet>` | A comma separated list of MAC addresses, IP addresses, IP ranges or aliases to spoof ([a list of supported range formats](https://github.com/malfunkt/iprange)). | 
-| `arp.spoof.whitelist` | `` | A comma separated list of MAC addresses, IP addresses, IP ranges or aliases to skip while spoofing. | 
+| `arp.spoof.whitelist` |  | A comma separated list of MAC addresses, IP addresses, IP ranges or aliases to skip while spoofing. | 
 
 **Examples**
 
