@@ -1,4 +1,4 @@
-A **Linux only** module that relies on NFQUEUEs in order to actively filter packets, using [Go native plugins](https://golang.org/pkg/plugin/).
+A **Linux only** module that relies on NFQUEUEs in order to actively filter packets, using [Go native plugins](https://golang.org/pkg/plugin/) (plugins for this module can be found [in this repository](https://github.com/bettercap/packet.proxy-plugins)).
 
 **Commands**
 
