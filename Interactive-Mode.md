@@ -97,6 +97,7 @@ To print all variables and their values instead, you can use `get *` or `get var
 | `sleep SECONDS` | Sleep for the given amount of seconds. |
 | `get VARIABLE` | Get the value of `VARIABLE`, use `*` for all. |
 | `set VARIABLE VALUE` | Set the value of `VARIABLE` to `VALUE`. |
+| `read VARIABLE PROMPT` | Show a `PROMPT` to ask the user for input that will be saved inside `VARIABLE`. |
 | `clear` | Clear the screen . |
 | `include CAPLET` | Load and run this caplet in the current session. |
 | `!COMMAND` | Execute a shell command and print its output. |
