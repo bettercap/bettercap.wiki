@@ -1,5 +1,9 @@
 A **Linux only** module that relies on NFQUEUEs in order to actively filter packets, using [Go native plugins](https://golang.org/pkg/plugin/) (plugins for this module can be found [in this repository](https://github.com/bettercap/packet.proxy-plugins)).
 
+**IMPORTANT**
+
+In order to be compiled correctly, plugin `.go` files need to be copied inside bettercap's source folder and compiled from there, otherwise you might have issues compiling due to dependency conflicts with the vendor folder.
+
 **Commands**
 
 | command | description |
