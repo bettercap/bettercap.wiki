@@ -39,6 +39,8 @@
        * [modules](https://github.com/bettercap/bettercap/wiki/http.modules)
 * **Servers**
   * [http.server](https://github.com/bettercap/bettercap/wiki/http.server)
+* **Rogue Servers**
+  * [mysql.server](https://github.com/bettercap/bettercap/wiki/mysql.server)
 * **Utils**
   * [mac.changer](https://github.com/bettercap/bettercap/wiki/mac.changer)
   * [gps](https://github.com/bettercap/bettercap/wiki/gps)
