@@ -24,3 +24,11 @@ One liner to start the server and steal /etc/passwd from clients connecting to y
 Now connect to your MySQL server and observe the file output on the Bettercap terminal
 
     $ mysql -u root -h 192.168.1.123 -pasdsasad --enable-local-infile
+
+**Author**
+
+[Bernardo Rodrigues](https://github.com/bmaia)
+
+**Ref**
+
+https://w00tsec.blogspot.it/2018/04/abusing-mysql-local-infile-to-read.html
