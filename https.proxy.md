@@ -19,3 +19,4 @@ A full featured HTTPS transparent proxy that can be scripted using [javascript m
 | `https.proxy.key` | `~/.bettercap-ca.key.pem` | HTTPS proxy certification authority TLS key file. |
 | `https.proxy.sslstrip` | `false` | Enable or disable SSL stripping. |
 | `https.proxy.script` | | Path of a [proxy module script](https://github.com/bettercap/bettercap/wiki/http.modules). |
+| `https.proxy.injectjs` | | URL, path or javascript code to inject into every HTML page. |
