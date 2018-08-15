@@ -17,3 +17,16 @@ A full featured HTTP transparent proxy that can be scripted using [javascript mo
 | `http.proxy.port` | `8080` | Port to bind the HTTP proxy to. |
 | `http.proxy.sslstrip` | `false` | Enable or disable SSL stripping. |
 | `http.proxy.script` | | Path of a [proxy module script](https://github.com/bettercap/bettercap/wiki/http.modules). |
+| `http.proxy.injectjs` | | URL, path or javascript code to inject into every HTML page. |
+
+**Examples**
+
+Will ARP spoof the whole network, enable sslstrip and inject a "Hello World" javascript alert to every HTML page being visited:
+
+```sh
+set http.proxy.injectjs alert("Hello World")
+set http.proxy.sslstrip true
+
+http.proxy on
+arp.spoof on
+```
