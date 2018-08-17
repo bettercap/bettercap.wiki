@@ -13,6 +13,12 @@ A RESTful API to script and/or interact with the session.
 |-----------|---------|-------------|
 | `api.rest.certificate` | `~/.bcap-api.rest.certificate.pem` | API TLS certificate (will be auto generated). | 
 | `api.rest.key` | `~/.bcap-api.rest.key.pem` | API TLS key. | 
+| `api.rest.certificate.bits` | `4096` | Number of bits of the RSA private key of the generated HTTPS certificate. |
+| `api.rest.certificate.commonname` | `bettercap` | Common Name field of the generated HTTPS certificate. |
+| `api.rest.certificate.country` | `US` | Country field of the generated HTTPS certificate. |
+| `api.rest.certificate.locality` | | Locality field of the generated HTTPS certificate. |
+| `api.rest.certificate.organization` | `bettercap devteam` | Organization field of the generated HTTPS certificate. |
+| `api.rest.certificate.organizationalunit` | `https://bettercap.org/` | Organizational Unit field of the generated HTTPS certificate. |
 | `api.rest.address` | `<interface address>` | Address to bind the API REST server to. | 
 | `api.rest.port` | `8083` | Port to bind the API REST server to. | 
 | `api.rest.username` | | **Mandatory** API HTTP basic auth username. | 
