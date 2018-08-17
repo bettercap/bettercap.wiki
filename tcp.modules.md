@@ -13,19 +13,8 @@ function onData(from, to, data) {
 }
 ```
 
-Modules can change the `data` buffer and return it, signaling the module to override the original buffer. For instance the [tcp-req-dump.cap caplet](https://github.com/bettercap/caplets/blob/master/tcp-req-dump.cap) is using the `onData` function in order to override requests to `example.com` on port `80`:
+Modules can change the `data` buffer and return it, signaling the proxy to override the original buffer.
 
-```js
-function onData(from, to, data) {
-    if( data.indexOf("Accept-Encoding: gzip, deflate") != -1 ) {
-        log("Disabling gzip response");
-        data = data.replace("Accept-Encoding: gzip, deflate", "Accept-Encoding: text/plain");
-        return data;
-    }
-
-    return data.replace(/Example/g, "POPOPOP");
-}
-```
 ### Builtin Functions
 
 Modules can use the following builtin functions.
