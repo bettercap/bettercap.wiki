@@ -7,7 +7,7 @@ function onLoad() {
 }
 
 // called when data is available
-// return a string to override "data"
+// return an array of bytes to override "data"
 function onData(from, to, data) {
 
 }
