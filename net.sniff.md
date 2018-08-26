@@ -14,7 +14,7 @@ A network packet sniffer.
 |-----------|---------|-------------|
 | `net.sniff.output` |  | If set, the sniffer will write captured packets to this pcap file. |
 | `net.sniff.source` | | If set, the sniffer will read from this pcap file instead of the current interface. |
-| `net.sniff.verbose` | `true` | If true, every captured and parsed packet will be sent to the events.stream for displaying, otherwise only the ones parsed at the application layer (sni, http, etc). |
+| `net.sniff.verbose` | `false` | If true, every captured and parsed packet will be sent to the events.stream for displaying, otherwise only the ones parsed at the application layer (sni, http, etc). |
 | `net.sniff.local` | `false` | If true it will consider packets from/to this computer, otherwise it will skip them. |
 | `net.sniff.filter` | `not arp` | BPF filter for the sniffer. |
 | `net.sniff.regexp` | | If set, only packets with a payload matching this regular expression will be considered. |
