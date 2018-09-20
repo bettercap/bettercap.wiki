@@ -1,4 +1,4 @@
-A RESTful API to script and/or interact with the session.
+A RESTful API server to script and/or interact with the session, starts on HTTP and unauthenticated by default, can be switched to HTTPS and basic auth by using the proper parameters.
 
 **Commands**
 
@@ -11,8 +11,8 @@ A RESTful API to script and/or interact with the session.
 
 | parameter | default | description |
 |-----------|---------|-------------|
-| `api.rest.certificate` | `~/.bcap-api.rest.certificate.pem` | API TLS certificate (will be auto generated). | 
-| `api.rest.key` | `~/.bcap-api.rest.key.pem` | API TLS key. | 
+| `api.rest.certificate` |  | API TLS certificate (will be auto generated if not existing), fill to enable HTTPS. | 
+| `api.rest.key` | | API TLS key (will be auto generated if not existing), fill to enable HTTPS. | 
 | `api.rest.certificate.bits` | `4096` | Number of bits of the RSA private key of the generated HTTPS certificate. |
 | `api.rest.certificate.commonname` | `bettercap` | Common Name field of the generated HTTPS certificate. |
 | `api.rest.certificate.country` | `US` | Country field of the generated HTTPS certificate. |
@@ -20,9 +20,9 @@ A RESTful API to script and/or interact with the session.
 | `api.rest.certificate.organization` | `bettercap devteam` | Organization field of the generated HTTPS certificate. |
 | `api.rest.certificate.organizationalunit` | `https://bettercap.org/` | Organizational Unit field of the generated HTTPS certificate. |
 | `api.rest.address` | `<interface address>` | Address to bind the API REST server to. | 
-| `api.rest.port` | `8083` | Port to bind the API REST server to. | 
-| `api.rest.username` | | **Mandatory** API HTTP basic auth username. | 
-| `api.rest.password` | | **Mandatory** API HTTP basic auth password. | 
+| `api.rest.port` | `8081` | Port to bind the API REST server to. | 
+| `api.rest.username` | | API HTTP basic auth username. | 
+| `api.rest.password` | | API HTTP basic auth password. | 
 | `api.rest.websocket` | `false` | If true the `/api/events` route will be available as a websocket endpoint instead of HTTPS. |
 
 ## Routes
