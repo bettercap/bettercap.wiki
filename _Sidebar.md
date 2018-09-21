@@ -15,7 +15,8 @@
   * [events.stream](https://github.com/bettercap/bettercap/wiki/events.stream)
   * [ticker](https://github.com/bettercap/bettercap/wiki/ticker)
   * [api.rest](https://github.com/bettercap/bettercap/wiki/api.rest)
-  * [update.check](https://github.com/bettercap/bettercap/wiki/update.check)
+  * [update](https://github.com/bettercap/bettercap/wiki/update.check)
+  * [caplets](https://github.com/bettercap/bettercap/wiki/caplets.update)
 * **Bluetooth Low Energy**
   * [ble.recon / enum / write](https://github.com/bettercap/bettercap/wiki/ble)
 * **802.11**
