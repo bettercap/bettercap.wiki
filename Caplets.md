@@ -1,8 +1,22 @@
 Caplets, or `.cap` files are a powerful way to script bettercap's interactive sessions, think about them as the `.rc` files of Metasploit. You will find updated caplets and modules [in this repository](https://github.com/bettercap/caplets), you're strongly invited to check it out in order to fully understand the features of this tool.
 
+## How to Install / Update
+
+Caplets can be installed and updated using the [caplets](/wiki/caplets.update) module.
+
+**From the command line**
+
+    sudo bettercap -eval "caplets.update; q"
+
+**From bettercap itself**
+
+    > caplets.update
+
+## How to Use
+
 Caplets can be used in two ways.
 
-## From the interactive session
+**From the interactive session**
 
 Whenever you type a command which is not recognized by the interactive session, bettercap will try to load the relative caplet file, let's see an example.
 
@@ -30,7 +44,7 @@ The loading order is:
 2. `./caplets/reload.cap`
 3. Any folder in the environment variable `$CAPSPATH` if defined (values are separated by `:` like in `$PATH`).
 
-## From the command line
+**From the command line**
 
 Using the `-caplet` command line argument, for example:
 
