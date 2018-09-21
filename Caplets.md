@@ -2,7 +2,7 @@ Caplets, or `.cap` files are a powerful way to script bettercap's interactive se
 
 ## How to Install / Update
 
-Caplets can be installed and updated using the [caplets](/wiki/caplets.update) module.
+Caplets can be installed and updated using the [caplets](/bettercap/bettercap/wiki/caplets.update) module.
 
 **From the command line**
 
