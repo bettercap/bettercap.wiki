@@ -17,6 +17,8 @@ This module is enabled by default and is responsible for reporting events (logs,
 | parameter | default | description |
 |-----------|---------|-------------|
 | `events.stream.output` |  | If not empty, events will be written to this file instead of the standard output. |
+| `events.stream.http.request.dump` | `false` | If true all HTTP requests will be dumped. |
+| `events.stream.http.response.dump` | `false` | If true all HTTP responses will be dumped. |
 
 **Examples**
 
