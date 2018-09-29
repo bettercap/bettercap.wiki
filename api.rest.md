@@ -24,6 +24,7 @@ A RESTful API server to script and/or interact with the session, starts on HTTP 
 | `api.rest.username` | | API HTTP basic auth username. | 
 | `api.rest.password` | | API HTTP basic auth password. | 
 | `api.rest.websocket` | `false` | If true the `/api/events` route will be available as a websocket endpoint instead of HTTPS. |
+| `api.rest.alloworigin` | `*` | Value of the Access-Control-Allow-Origin header of the API server. |
 
 ## Routes
 
