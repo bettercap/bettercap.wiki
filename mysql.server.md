@@ -15,6 +15,7 @@ A simple Rogue MySQL server, to be used to exploit LOCAL INFILE and read arbitra
 | `mysql.server.outfile` | | If filled, the INFILE buffer will be saved to this path instead of being logged. |
 | `mysql.server.address` |  `<interface address>` | Address to bind the mysql server to. |
 | `mysql.server.port` | `3306` | Port to bind the mysql server to. |
+| `mysql.server.outfile` | If filled, the INFILE buffer will be saved to this path instead of being logged. | 
 
 **Examples**
 
