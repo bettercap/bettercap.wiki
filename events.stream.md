@@ -17,6 +17,11 @@ This module is enabled by default and is responsible for reporting events (logs,
 | parameter | default | description |
 |-----------|---------|-------------|
 | `events.stream.output` |  | If not empty, events will be written to this file instead of the standard output. |
+| `events.stream.output.rotate` | `true` | If true will enable log rotation. |
+| `events.stream.output.rotate.compress` | `true` | If true will enable log rotation compression. |
+| `events.stream.output.rotate.how` | `size` | Rotate by `size` or `time`. |
+| `events.stream.output.rotate.when` | `10485760` | File size or time duration in seconds for log rotation. |
+| `events.stream.output.rotate.format` | `2006-01-02 15:04:05` | Datetime format to use for log rotation file names. |
 | `events.stream.http.request.dump` | `false` | If true all HTTP requests will be dumped. |
 | `events.stream.http.response.dump` | `false` | If true all HTTP responses will be dumped. |
 
