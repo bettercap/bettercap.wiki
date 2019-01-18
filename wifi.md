@@ -10,7 +10,7 @@ The `wifi.*` modules work with a WiFi interface supporting monitor mode and pack
 | `wifi.recon off` | Stop 802.11 wireless base stations discovery. |
 | `wifi.recon BSSID` | Set 802.11 base station address to filter for. |
 | `wifi.recon clear` | Remove the 802.11 base station filter. |
-| `wifi.deauth BSSID` | Start a 802.11 deauth attack, if an access point BSSID is provided, every client will be deauthenticated, otherwise only the selected client. |
+| `wifi.deauth BSSID` | Start a 802.11 deauth attack, if an access point BSSID is provided, every client will be deauthenticated, otherwise only the selected client (**use ff:ff:ff:ff:ff:ff to deauth everything**). |
 | `wifi.show` | Show current wireless stations list (default sorting by RSSI). |
 | `wifi.recon.channel CHANNEL` | Comma separated list of channels to hop on. |
 | `wifi.recon.channel clear` | Enable channel hopping on all supported channels. |
@@ -23,6 +23,7 @@ The `wifi.*` modules work with a WiFi interface supporting monitor mode and pack
 | `wifi.hop.period` | `250` | If channel hopping is enabled (empty `wifi.recon.channel`), this is the time in millseconds the algorithm will hop on every channel (it'll be doubled if both 2.4 and 5.0 bands are available). |
 | `wifi.source.file` | | If set, the wifi module will read from this pcap file instead of the hardware interface. |
 | `wifi.skip-broken` | `true` | If true, dot11 packets with an invalid checksum will be skipped. |
+| `wifi.deauth.skip` | | Comma separated list of BSSID to skip while sending deauth packets. |
 | `wifi.ap.ssid` | `FreeWifi` | SSID of the fake access point. |
 | `wifi.ap.bssid` | `<random mac>` | BSSID of the fake access point. |
 | `wifi.ap.channel` | `1` | Channel of the fake access point. |
