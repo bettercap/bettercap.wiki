@@ -46,6 +46,25 @@ Only recon on channels 1, 2 and 3:
 
     > wifi.recon on; wifi.recon.channel 1,2,3
 
+Sort by BSSID and filter for BSSIDs starting with `F4`:
+
+    > set wifi.show.sort_by bssid
+    > set wifi.show.sort asc
+    > set wifi.show.filter ^F4
+    > wifi.show
+
+Filter by access points starting with the string `AP` in their ESSID:
+
+    > set wifi.show.filter ^AP
+    > wifi.show
+
+Show top 10 access points sorted by last activity timestamp:
+
+    > set wifi.show.sort_by seen
+    > set wifi.show.sort desc
+    > set wifi.show.limit 10
+    > wifi.show
+
 Keep deauthing clients from the access point with BSSID `DE:AD:BE:EF:DE:AD` every five seconds:
 
     > set ticker.period 5; set ticker.commands "wifi.deauth DE:AD:BE:EF:DE:AD"; ticker on
