@@ -18,3 +18,17 @@ This module is enabled by default and is responsible for reading periodically th
 | `net.show.sort_by` | `ip` | Defines sorting field for `net.show`, available: `ip`, `mac`, `seen`, `sent`, `rcvd`. |
 | `net.show.sort` | `asc` | Defines sorting direction for `net.show`. |
 | `net.show.limit` | `0` | If greater than zero, defines limit for `net.show`. |
+
+**Examples**
+
+Sort by IP and filter for MAC addresses starting with `B8`:
+
+    > set net.show.sort asc
+    > set net.show.sort_by ip
+    > set net.show.filter ^B8
+    > net.show
+
+Filter by endpoints with the string `Apple` in their hostname or vendor fields:
+
+    > set net.show.filter Apple
+    > net.show
