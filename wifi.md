@@ -21,7 +21,7 @@ The `wifi.*` modules work with a WiFi interface supporting monitor mode and pack
 | parameter | default | description |
 |-----------|---------|-------------|
 | `wifi.show.filter` | |  Defines a regular expression filter for `wifi.show`.|
-| `wifi.show.sort_by` | `rssi` | Defines sorting field for `wifi.show`, available: `rssi`, `bssid`, `essid`, `channel`, `encryption`, `clients`, `seen`, `sent`, `rcvd`. |
+| `wifi.show.sort` | `rssi asc` | Defines sorting field (`rssi`, `bssid`, `essid`, `channel`, `encryption`, `clients`, `seen`, `sent`, `rcvd`) and direction (`asc` or `desc`) for `wifi.show`. |
 | `wifi.show.sort` | `asc` | Defines sorting direction for `wifi.show`. |
 | `wifi.show.limit` | `0` | If greater than zero, defines limit for `wifi.show`. |
 | `wifi.hop.period` | `250` | If channel hopping is enabled (empty `wifi.recon.channel`), this is the time in millseconds the algorithm will hop on every channel (it'll be doubled if both 2.4 and 5.0 bands are available). |
@@ -48,8 +48,7 @@ Only recon on channels 1, 2 and 3:
 
 Sort by BSSID and filter for BSSIDs starting with `F4`:
 
-    > set wifi.show.sort_by bssid
-    > set wifi.show.sort asc
+    > set wifi.show.sort bssid asc
     > set wifi.show.filter ^F4
     > wifi.show
 
@@ -60,8 +59,7 @@ Filter by access points starting with the string `AP` in their ESSID:
 
 Show top 10 access points sorted by last activity timestamp:
 
-    > set wifi.show.sort_by seen
-    > set wifi.show.sort desc
+    > set wifi.show.sort seen desc
     > set wifi.show.limit 10
     > wifi.show
 
