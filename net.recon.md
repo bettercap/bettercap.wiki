@@ -15,7 +15,7 @@ This module is enabled by default and is responsible for reading periodically th
 |-----------|---------|-------------|
 | `net.show.meta` | `true` | If true, the net.show command will show all metadata collected about each endpoint. |
 | `net.show.filter` | |  Defines a regular expression filter for `net.show`.|
-| `net.show.sor` | `ip asc` | Defines sorting field (`ip`, `mac`, `seen`, `sent`, `rcvd`) and direction (`asc` or `desc` for `net.show`. |
+| `net.show.sort` | `ip asc` | Defines sorting field (`ip`, `mac`, `seen`, `sent`, `rcvd`) and direction (`asc` or `desc`) for `net.show`. |
 | `net.show.sort` | `asc` | Defines sorting direction for `net.show`. |
 | `net.show.limit` | `0` | If greater than zero, defines limit for `net.show`. |
 
