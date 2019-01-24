@@ -23,12 +23,19 @@ This module is enabled by default and is responsible for reading periodically th
 
 Sort by IP and filter for MAC addresses starting with `B8`:
 
-    > set net.show.sort asc
     > set net.show.sort_by ip
+    > set net.show.sort asc
     > set net.show.filter ^B8
     > net.show
 
 Filter by endpoints with the string `Apple` in their hostname or vendor fields:
 
     > set net.show.filter Apple
+    > net.show
+
+Show top 10 endpoints sorted by last activity timestamp:
+
+    > set net.show.sort_by seen
+    > set net.show.sort desc
+    > set net.show.limit 10
     > net.show
