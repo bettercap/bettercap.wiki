@@ -1,4 +1,4 @@
-A network packet sniffer.
+A network packet sniffer and fuzzer.
 
 **Commands**
 
