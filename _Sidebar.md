@@ -24,7 +24,7 @@
 * **Ethernet and IP**
   * [net.recon](https://github.com/bettercap/bettercap/wiki/net.recon)
   * [net.probe](https://github.com/bettercap/bettercap/wiki/net.probe)
-  * [net.sniff](https://github.com/bettercap/bettercap/wiki/net.sniff)
+  * [net.sniff / net.fuzz](https://github.com/bettercap/bettercap/wiki/net.sniff)
   * [syn.scan](https://github.com/bettercap/bettercap/wiki/syn.scan)
   * [wake on lan](https://github.com/bettercap/bettercap/wiki/wol)
   * **Spoofers**
