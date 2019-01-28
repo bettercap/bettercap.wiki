@@ -63,12 +63,12 @@ set net.sniff.filter "host 224.0.0.251 and port 5353"
 net.fuzz on
 ```
 
-Change 100% of WiFi packets by fuzzing 70% of their Dot11InformationElement layers:
+Change 100% of WiFi packets by fuzzing 70% of their `Dot11InformationElement` and `Dot11Data` layers:
 
 ```sh
 set net.sniff.verbose true
 set net.fuzz.rate 1.0
 set net.fuzz.ratio 0.7
-set net.fuzz.layers Dot11InformationElement
+set net.fuzz.layers Dot11InformationElement, Dot11Data
 net.fuzz on
 ```
