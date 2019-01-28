@@ -7,6 +7,8 @@ A network packet sniffer.
 | `net.sniff on` | Start the packet sniffer. |
 | `net.sniff off` | Stop the packet sniffer. |
 | `net.sniff stats` | Print the packet sniffer session configuration and statistics. |
+| `net.fuzz on` | Enable fuzzing for every sniffed packet containing the sapecified layers. |
+| `net.fuzz off` | Disable fuzzing. |
 
 **Parameters**
 
@@ -18,6 +20,10 @@ A network packet sniffer.
 | `net.sniff.local` | `false` | If true it will consider packets from/to this computer, otherwise it will skip them. |
 | `net.sniff.filter` | `not arp` | BPF filter for the sniffer. |
 | `net.sniff.regexp` | | If set, only packets with a payload matching this regular expression will be considered. |
+| `net.fuzz.layers` | `Payload` | Comma separated [types of layer](https://github.com/google/gopacket/blob/master/layers/layertypes.go#L13) to fuzz. |
+| `net.fuzz.rate` | `1.0` | Rate in the [0.0,1.0] interval of packets to fuzz. |
+| `net.fuzz.ratio` | `0.4` | Rate in the [0.0,1.0] interval of bytes to fuzz for each packet. |
+| `net.fuzz.silent` | `false` | If true it will not report fuzzed packets. |
 
 **Examples**
 
@@ -44,4 +50,25 @@ set net.sniff.filter ether proto 0x888e
 set net.sniff.output wpa.pcap
 net.sniff on
 ...
+```
+
+Change 90% of mDNS incoming packets by fuzzing 40% of their payload (will reinject fuzzed packets):
+
+```sh
+set net.sniff.verbose true
+set net.fuzz.rate 0.9
+set net.fuzz.ratio 0.4
+set net.fuzz.silent false
+set net.sniff.filter "host 224.0.0.251 and port 5353"
+net.fuzz on
+```
+
+Change 100% of WiFi packets by fuzzing 70% of their Dot11InformationElement layers:
+
+```sh
+set net.sniff.verbose true
+set net.fuzz.rate 1.0
+set net.fuzz.ratio 0.7
+set net.fuzz.layers Dot11InformationElement
+net.fuzz on
 ```
