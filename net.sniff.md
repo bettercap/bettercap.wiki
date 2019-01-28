@@ -59,6 +59,7 @@ set net.sniff.verbose true
 set net.fuzz.rate 0.9
 set net.fuzz.ratio 0.4
 set net.fuzz.silent false
+set net.fuzz.layers Payload
 set net.sniff.filter "host 224.0.0.251 and port 5353"
 net.fuzz on
 ```
