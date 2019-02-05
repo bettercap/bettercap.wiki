@@ -6,7 +6,7 @@ The `wifi.*` modules work with a WiFi interface supporting monitor mode and pack
 
 | command | description |
 |---------|-------------|
-| `wifi.recon on` | Start 802.11 wireless base stations discovery. |
+| `wifi.recon on` | Start 802.11 wireless base stations discovery and handshakes capture. |
 | `wifi.recon off` | Stop 802.11 wireless base stations discovery. |
 | `wifi.recon BSSID` | Set 802.11 base station address to filter for. |
 | `wifi.recon clear` | Remove the 802.11 base station filter. |
@@ -26,6 +26,7 @@ The `wifi.*` modules work with a WiFi interface supporting monitor mode and pack
 | `wifi.show.sort` | `asc` | Defines sorting direction for `wifi.show`. |
 | `wifi.show.limit` | `0` | If greater than zero, defines limit for `wifi.show`. |
 | `wifi.hop.period` | `250` | If channel hopping is enabled (empty `wifi.recon.channel`), this is the time in millseconds the algorithm will hop on every channel (it'll be doubled if both 2.4 and 5.0 bands are available). |
+| `wifi.handshakes.file` | `~/bettercap-wifi-handshakes.pcap` | File path of the pcap file to save handshakes to. |
 | `wifi.source.file` | | If set, the wifi module will read from this pcap file instead of the hardware interface. |
 | `wifi.skip-broken` | `true` | If true, dot11 packets with an invalid checksum will be skipped. |
 | `wifi.deauth.skip` | | Comma separated list of BSSID to skip while sending deauth packets. |
