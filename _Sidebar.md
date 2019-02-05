@@ -41,6 +41,7 @@
        * [modules](https://github.com/bettercap/bettercap/wiki/http.modules)
 * **Servers**
   * [http.server](https://github.com/bettercap/bettercap/wiki/http.server)
+  * [https.server](https://github.com/bettercap/bettercap/wiki/https.server)
 * **Rogue Servers**
   * [mysql.server](https://github.com/bettercap/bettercap/wiki/mysql.server)
 * **Utils**
