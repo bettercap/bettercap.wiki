@@ -10,7 +10,7 @@ The `wifi.*` modules work with a WiFi interface supporting monitor mode and pack
 | `wifi.recon off` | Stop 802.11 wireless base stations discovery. |
 | `wifi.recon BSSID` | Set 802.11 base station address to filter for. |
 | `wifi.recon clear` | Remove the 802.11 base station filter. |
-| `wifi.deauth BSSID` | Start a 802.11 deauth attack, if an access point BSSID is provided, every client will be deauthenticated, otherwise only the selected client (**use ff:ff:ff:ff:ff:ff to deauth everything**). |
+| `wifi.deauth BSSID` | Start a 802.11 deauth attack, if an access point BSSID is provided, every client will be deauthenticated, otherwise only the selected client (**use `all`, `*` or `ff:ff:ff:ff:ff:ff` to deauth everything**). |
 | `wifi.show` | Show current wireless stations list (default sorting by RSSI). |
 | `wifi.show.wps BSSID` | Show WPS information about a given station (**use ff:ff:ff:ff:ff:ff for all**). |
 | `wifi.recon.channel CHANNEL` | Comma separated list of channels to hop on. |
