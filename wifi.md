@@ -31,6 +31,7 @@ The `wifi.*` modules work with a WiFi interface supporting monitor mode and pack
 | `wifi.skip-broken` | `true` | If true, dot11 packets with an invalid checksum will be skipped. |
 | `wifi.deauth.skip` | | Comma separated list of BSSID to skip while sending deauth packets. |
 | `wifi.deauth.silent` | `false` | If true, messages from `wifi.deauth` will be suppressed. |
+| `wifi.deauth.open` | `true` | Send wifi deauth packets to open networks. |
 | `wifi.ap.ssid` | `FreeWifi` | SSID of the fake access point. |
 | `wifi.ap.bssid` | `<random mac>` | BSSID of the fake access point. |
 | `wifi.ap.channel` | `1` | Channel of the fake access point. |
