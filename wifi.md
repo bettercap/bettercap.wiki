@@ -30,6 +30,9 @@ The `wifi.*` modules work with a WiFi interface supporting monitor mode and pack
 | `wifi.handshakes.file` | `~/bettercap-wifi-handshakes.pcap` | File path of the pcap file to save handshakes to. |
 | `wifi.source.file` | | If set, the wifi module will read from this pcap file instead of the hardware interface. |
 | `wifi.skip-broken` | `true` | If true, dot11 packets with an invalid checksum will be skipped. |
+| `wifi.assoc.skip` | | Comma separated list of BSSID to skip while sending association requests. |
+| `wifi.assoc.silent` | `false` | If true, messages from wifi.assoc will be suppressed. |
+| `wifi.assoc.open` | `false` | Send association requests to open networks. | 
 | `wifi.deauth.skip` | | Comma separated list of BSSID to skip while sending deauth packets. |
 | `wifi.deauth.silent` | `false` | If true, messages from `wifi.deauth` will be suppressed. |
 | `wifi.deauth.open` | `true` | Send wifi deauth packets to open networks. |
