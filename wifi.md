@@ -10,6 +10,7 @@ The `wifi.*` modules work with a WiFi interface supporting monitor mode and pack
 | `wifi.recon off` | Stop 802.11 wireless base stations discovery. |
 | `wifi.recon BSSID` | Set 802.11 base station address to filter for. |
 | `wifi.recon clear` | Remove the 802.11 base station filter. |
+| `wifi.assoc BSSID` | Send an association request to the selected BSSID in order to [receive a RSN PMKID](https://hashcat.net/forum/thread-7717.html) key (use `all`, `*` or `ff:ff:ff:ff:ff:ff` to iterate for every access point). |
 | `wifi.deauth BSSID` | Start a 802.11 deauth attack, if an access point BSSID is provided, every client will be deauthenticated, otherwise only the selected client (**use `all`, `*` or `ff:ff:ff:ff:ff:ff` to deauth everything**). |
 | `wifi.show` | Show current wireless stations list (default sorting by RSSI). |
 | `wifi.show.wps BSSID` | Show WPS information about a given station (use `all`, `*` or `ff:ff:ff:ff:ff:ff` to select all). |
