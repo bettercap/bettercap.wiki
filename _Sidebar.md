@@ -20,7 +20,7 @@
 * **Bluetooth Low Energy**
   * [ble.recon / enum / write](https://github.com/bettercap/bettercap/wiki/ble)
 * **802.11**
-  * [wifi.recon / deauth / ap](https://github.com/bettercap/bettercap/wiki/wifi)
+  * [wifi.recon / assoc / deauth / ap](https://github.com/bettercap/bettercap/wiki/wifi)
 * **Ethernet and IP**
   * [net.recon](https://github.com/bettercap/bettercap/wiki/net.recon)
   * [net.probe](https://github.com/bettercap/bettercap/wiki/net.probe)
