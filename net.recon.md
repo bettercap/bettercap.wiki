@@ -8,12 +8,13 @@ This module is enabled by default and is responsible for reading periodically th
 | `net.recon off` | Stop network hosts discovery. |
 | `net.show` | Show cache hosts list (default sorting by ip). |
 | `net.show ADDRESS1, ADDRESS2` | Show information about a specific list of addresses (by IP or MAC). |
+| `net.show.meta ADDRESS1, ADDRESS2` | Show meta information (mDNS, UPnP, open ports, etc) about a specific list of addresses (by IP or MAC). | 
 
 **Parameters**
 
 | parameter | default | description |
 |-----------|---------|-------------|
-| `net.show.meta` | `true` | If true, the net.show command will show all metadata collected about each endpoint. |
+| `net.show.meta` | `false` | If true, the net.show command will show all metadata collected about each endpoint. |
 | `net.show.filter` | |  Defines a regular expression filter for `net.show`.|
 | `net.show.sort` | `ip asc` | Defines sorting field (`ip`, `mac`, `seen`, `sent`, `rcvd`) and direction (`asc` or `desc`) for `net.show`. |
 | `net.show.sort` | `asc` | Defines sorting direction for `net.show`. |
