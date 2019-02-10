@@ -8,7 +8,7 @@ This module is enabled by default and is responsible for reading periodically th
 | `net.recon off` | Stop network hosts discovery. |
 | `net.show` | Show cache hosts list (default sorting by ip). |
 | `net.show ADDRESS1, ADDRESS2` | Show information about a specific list of addresses (by IP or MAC). |
-| `net.show.meta ADDRESS1, ADDRESS2` | Show meta information (mDNS, UPnP, open ports, etc) about a specific list of addresses (by IP or MAC). | 
+| `net.show.meta ADDRESS1, ADDRESS2` | Show metadata (mDNS, UPnP, open ports, etc) about a specific list of addresses (by IP or MAC). | 
 
 **Parameters**
 
