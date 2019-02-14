@@ -30,6 +30,5 @@ Write the bytes `ff ff ff ff ff ff ff ff` to the BLE device `04:52:de:ad:be:ef` 
 
 **Known Issues**
 
-* [ble.enum only works one time per execution](https://github.com/bettercap/bettercap/issues/163)
 * [incomplete support for macOS](https://github.com/bettercap/bettercap/issues/74)
 * Just not supported on Windows.
