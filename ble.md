@@ -10,6 +10,14 @@ This module is responsible for Bluetooth Low Energy devices discovery.
 | `ble.enum MAC` | Enumerate services and characteristics for the given BLE device. |
 | `ble.write MAC UUID HEX_DATA` | Write the `HEX_DATA` buffer to the BLE device with the specified `MAC` address, to the characteristics with the given `UUID`. |
 
+**Parameters**
+
+| parameter | default | description |
+|-----------|---------|-------------|
+| `ble.show.filter` | |  Defines a regular expression filter for `ble.show`.|
+| `ble.show.sort` | `rssi asc` | Defines sorting field (`rssi`, `mac`, or `seen`) and direction (`asc` or `desc`) for `ble.show`. |
+| `ble.show.limit` | `0` | If greater than zero, defines limit for `ble.show`. |
+
 **Examples**
 
 Connect, enumerate and read characteristics from the BLE device `04:52:de:ad:be:ef`:
