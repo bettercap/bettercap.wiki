@@ -8,6 +8,7 @@ The `wifi.*` modules work with a WiFi interface supporting monitor mode and pack
 |---------|-------------|
 | `wifi.recon on` | Start 802.11 wireless base stations discovery and handshakes capture. |
 | `wifi.recon off` | Stop 802.11 wireless base stations discovery. |
+| `wifi.clear` | Clear all access points collected by the WiFi discovery module. |
 | `wifi.recon BSSID` | Set 802.11 base station address to filter for. |
 | `wifi.recon clear` | Remove the 802.11 base station filter. |
 | `wifi.assoc BSSID` | Send an association request to the selected BSSID in order to [receive a RSN PMKID](https://hashcat.net/forum/thread-7717.html) key (use `all`, `*` or `ff:ff:ff:ff:ff:ff` to iterate for every access point). |
