@@ -6,6 +6,7 @@ This module is responsible for Bluetooth Low Energy devices discovery.
 |---------|-------------|
 | `ble.recon on` | Start Bluetooth Low Energy devices discovery. |
 | `ble.recon off` | Stop Bluetooth Low Energy devices discovery. |
+| `ble.clear` | Clear all devices collected by the BLE discovery module. |
 | `ble.show` | Show discovered Bluetooth Low Energy devices. |
 | `ble.enum MAC` | Enumerate services and characteristics for the given BLE device. |
 | `ble.write MAC UUID HEX_DATA` | Write the `HEX_DATA` buffer to the BLE device with the specified `MAC` address, to the characteristics with the given `UUID`. |
