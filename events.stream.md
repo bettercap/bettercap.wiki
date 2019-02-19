@@ -10,6 +10,7 @@ This module is enabled by default and is responsible for reporting events (logs,
 | `events.waitfor TAG TIMEOUT?` | Wait for an event with the given tag either forever or for a timeout in seconds. |
 | `events.ignore FILTER` | Events with an identifier matching this filter will not be shown (use multiple times to add more filters). | 
 | `events.include FILTER` | Used to remove filters passed with the events.ignore command. |
+| `events.filters.clear` | Clear the list of filters passed with the `events.ignore` command. |
 | `events.clear` | Clear the events stream buffer. |
 
 **Parameters**
