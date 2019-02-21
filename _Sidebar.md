@@ -17,6 +17,8 @@
   * [api.rest](https://github.com/bettercap/bettercap/wiki/api.rest)
   * [update](https://github.com/bettercap/bettercap/wiki/update.check)
   * [caplets](https://github.com/bettercap/bettercap/wiki/caplets.update)
+* **HID on 2.4Ghz (mousejacking)**
+  * [hid.recon / sniff / inject](https://github.com/bettercap/bettercap/wiki/hid)
 * **Bluetooth Low Energy**
   * [ble.recon / enum / write](https://github.com/bettercap/bettercap/wiki/ble)
 * **802.11**
