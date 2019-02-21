@@ -31,7 +31,7 @@ And it is known to support detection and [DuckyScript](https://github.com/hak5da
 | `hid.recon off` | Stop scanning for HID devices on the 2.4Ghz spectrum. |
 | `hid.show` | Show a list of detected HID devices on the 2.4Ghz spectrum. |
 | `hid.sniff ADDRESS` | Start sniffing a specific ADDRESS in order to collect payloads, use 'clear' to stop collecting. |
-| `hid.inject ADDRESS LAYOUT FILENAME` | Parse the DuckyScript FILENAME and inject it as HID frames spoofing the device ADDRESS, using the LAYOUT keyboard mapping. |
+| `hid.inject ADDRESS LAYOUT FILENAME` | Parse the DuckyScript `FILENAME` and inject it as HID frames spoofing the device `ADDRESS`, using the `LAYOUT` keyboard mapping (available layouts: `BE BR CA CH DE DK ES FI FR GB HR IT NO PT RU SI SV TR US`). |
 
 **Parameters**
 
