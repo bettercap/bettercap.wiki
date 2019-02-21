@@ -26,6 +26,7 @@ The `wifi.*` modules work with a WiFi interface supporting monitor mode and pack
 | `wifi.region`| `BO` | Set the WiFi region to this value before activating the interface. |
 | `wifi.txpower` | `30` | Set WiFi transmission power to this value before activating the interface. |
 | `wifi.rssi.min` | `-200` | Minimum WiFi signal strength in dBm. |
+| ` wifi.show.manufacturer` | `false` | If true, wifi.show will also show the devices manufacturers. |
 | `wifi.show.filter` | |  Defines a regular expression filter for `wifi.show`.|
 | `wifi.show.sort` | `rssi asc` | Defines sorting field (`rssi`, `bssid`, `essid`, `channel`, `encryption`, `clients`, `seen`, `sent`, `rcvd`) and direction (`asc` or `desc`) for `wifi.show`. |
 | `wifi.show.sort` | `asc` | Defines sorting direction for `wifi.show`. |
