@@ -1,4 +1,4 @@
-This module is enabled by default and is responsible for reporting events (logs, new hosts being found, etc) during your interactive session.
+This module is enabled by default and is responsible for reporting events (logs, new hosts being found, etc) during your interactive session and programmatically execute commands when specific events occur.
 
 **Commands**
 
@@ -7,11 +7,15 @@ This module is enabled by default and is responsible for reporting events (logs,
 | `events.stream on` | Start the events stream. |
 | `events.stream off` | Stop the events stream. |
 | `events.show LIMIT?` | Show the events stream ( `LIMIT` is an optional parameter ). |
-| `events.waitfor TAG TIMEOUT?` | Wait for an event with the given tag either forever or for a timeout in seconds. |
 | `events.ignore FILTER` | Events with an identifier matching this filter will not be shown (use multiple times to add more filters). | 
 | `events.include FILTER` | Used to remove filters passed with the events.ignore command. |
 | `events.filters.clear` | Clear the list of filters passed with the `events.ignore` command. |
 | `events.clear` | Clear the events stream buffer. |
+| `events.waitfor TAG TIMEOUT?` | Wait for an event with the given tag either forever or for a timeout in seconds. |
+| `events.on TAG COMMANDS` | Run COMMANDS when an event with the specified TAG is triggered (supports [json queries](https://github.com/antchfx/jsonquery) between brackets, like `{{Client\mac}}``). |
+| `events.triggers` | Show the list of event triggers created by the `events.on` command. |
+| `events.trigger.delete TRIGGER_ID` | Remove an event trigger given its TRIGGER_ID (use `events.triggers` to see the list of triggers). |
+| `events.triggers.clear` | Remove all event triggers (use `events.triggers` to see the list of triggers). |
 
 **Parameters**
 
