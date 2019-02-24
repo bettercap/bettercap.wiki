@@ -56,6 +56,10 @@ Ignore events from WiFi clients while using one of the [wifi modules](https://gi
 
     > events.ignore wifi.client. 
 
+Whenever a `wifi.client.new` event happens, execute the command `wifi.deauth {{Client/mac}}`, the expression `Client/mac` will be parsed as a [JSON query](https://github.com/antchfx/jsonquery) at runtime (for a list of available fields, `api.rest on` and visit `http://ip:8081/api/events` to see what's inside your event of interest):
+
+    > events.on wifi.client.new wifi.deauth {{Client/mac}}
+
 Start bettercap while muting events of the `net.recon` module ( new endpoint found, endpoint lost, etc ), sleep for one second and then enable them back (used to suppress initial discovery messages):
 
     $ sudo bettercap -eval "events.ignore endpoint.; sleep 1; events.include endpoint."
