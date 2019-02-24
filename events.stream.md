@@ -12,7 +12,7 @@ This module is enabled by default and is responsible for reporting events (logs,
 | `events.filters.clear` | Clear the list of filters passed with the `events.ignore` command. |
 | `events.clear` | Clear the events stream buffer. |
 | `events.waitfor TAG TIMEOUT?` | Wait for an event with the given tag either forever or for a timeout in seconds. |
-| `events.on TAG COMMANDS` | Run COMMANDS when an event with the specified TAG is triggered (supports [json queries](https://github.com/antchfx/jsonquery) between brackets, like `{{Client\mac}}` ). |
+| `events.on TAG COMMANDS` | Run COMMANDS when an event with the specified TAG is triggered (supports [XPATH JSON queries](https://github.com/antchfx/xpath) between brackets, like `{{Client\mac}}` ). |
 | `events.triggers` | Show the list of event triggers created by the `events.on` command. |
 | `events.trigger.delete TRIGGER_ID` | Remove an event trigger given its TRIGGER_ID (use `events.triggers` to see the list of triggers). |
 | `events.triggers.clear` | Remove all event triggers (use `events.triggers` to see the list of triggers). |
@@ -56,7 +56,7 @@ Ignore events from WiFi clients while using one of the [wifi modules](https://gi
 
     > events.ignore wifi.client. 
 
-Whenever a `wifi.client.new` event happens, execute the command `wifi.deauth {{Client/mac}}`, the expression `Client/mac` will be parsed as a [JSON query](https://github.com/antchfx/jsonquery) at runtime (for a list of available fields, `api.rest on` and visit `http://ip:8081/api/events` to see what's inside your event of interest):
+Whenever a `wifi.client.new` event happens, execute the command `wifi.deauth {{Client/mac}}`, the expression `Client/mac` will be parsed as an [XPath query on JSON](https://github.com/antchfx/xpath) at runtime (for a list of available fields, `api.rest on` and visit `http://ip:8081/api/events` to see what's inside your event of interest):
 
     > events.on wifi.client.new wifi.deauth {{Client/mac}}
 
